@@ -19,7 +19,7 @@ paginate: 5
 defaults:
   -
     scope:
-      path: "assets/gpg.txt"
+      path: "assets/my-gpg-public-key.txt"
     values:
       sitemap: false
   -
