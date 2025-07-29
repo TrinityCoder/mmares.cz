@@ -1,0 +1,33 @@
+//
+// This file contains my own trivial extensions to the minima theme.
+//
+.the-post-continues {
+    font-style: italic;
+}
+
+.trivia {
+    display: inline-block;
+    width: 100%;
+    background-color: 4px solid red;
+    padding: 10px;
+    border-radius: 5px;
+    color: #333;
+    font-size: 0.9em;
+    line-height: 1.5;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    margin-top: 20px;
+    margin-bottom: 20px;
+    border-left: 4px solid #2a7ae2;
+    background-color: #f0f8ff;
+    font-style: normal;
+    position: relative;
+
+    h2 {
+        text-align: center;
+        margin-top: 0;
+        font-size: 1.6em;
+        color: #2a7ae2;
+        font-style: normal;
+        font-weight: bold;
+    }
+}

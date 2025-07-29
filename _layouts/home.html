@@ -23,6 +23,10 @@ layout: default
         </h3>
         {%- if site.show_excerpts -%}
           {{ post.excerpt }}
+          
+          <dev class="the-post-continues">
+            <a href="{{ post.url | relative_url }}">The post continues...</a>
+          </dev>
         {%- endif -%}
       </li>
       {%- endfor -%}

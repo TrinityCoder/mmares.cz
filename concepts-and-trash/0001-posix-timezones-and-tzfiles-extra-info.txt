@@ -1,0 +1,35 @@
+
+## Intro (a bit of context regarding timezones)
+
+{{ important }}
+
+Example string (this is actually for my country - for the main city Prague, the Czech Republic):
+
+```sh
+CET-1CEST,M3.5.0,M10.5.0/3.
+```
+
+The format description of this string suggests that there is space between `std` and `offset`, but that's not true. These two are
+written with a space in between only in order for the two words
+not to blend (in reality, they're written without space, which is OK because the first one is a character string, the second one is a number).
+
+```sh
+std offset[dst[offset][,start[/time],end[/time]]]
+```
+
+1. `std` - specifies an abbreviation for the timezone. This is a declarative string, it has no functional value. In this case, the value is `CET`.
+2. `offset` is the time you have to add to your current
+local time in order to get (Coordinated Universal Time) UTC (therefore
+having `UTC+1` here means that your actual timezone is `UTC-1`).
+The format for offset is `[+|-]hh[:mm[:ss]]`. In this case, the value
+is `-1`.
+3. The next `dst` a `offset` have the same format as previous ones,
+but this time their values determine the Daylight Saving Time ([DST][0]), which - also known as "summer time" - is the time of the year when we change our clocks, usually one hour forward/backward.
+In this case, the values are `CEST` (meaning "Central European Summer Time - this is how we call Daylight Saving time in Central Europe) for `dst` and `offset` is not present at all, which means
+it's zero (`0`). Therefore, when transition to summer time is performed in the Czech Republic, we switch our clocks like from timezone `UTC+1` to `UTC+0`, which seemingly makes us loose one hour that day).
+4. The remainder of the string (`MX.Y.Z`) are.
+
+[0]: https://support.cyberdata.net/portal/en/kb/articles/010d63c0cfce3676151e1f2d5442e311
+[1]: https://en.wikipedia.org/wiki/Daylight_saving_time
+[2]: https://www.man7.org/linux/man-pages/man3/tzset.3.html
+[3]: https://www.man7.org/linux/man-pages/man5/tzfile.5.html
