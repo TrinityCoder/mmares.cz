@@ -7,25 +7,25 @@ description: >- # this means to ignore newlines until "baseurl:"
   A blog about IT, software, Linux...
 baseurl: "" # the subpath of your site, e.g. /blog
 url: "https://mmares.cz"
-facebook_username: Kvaternion
-instagram_username: mmares_cz
-github_username: TrinityCoder
 permalink: /:year/:title:output_ext
-disqus:
-  shortname: mmares-cz
 excerpt_separator: "<!-- more -->"
 show_excerpts: true
 paginate: 5
 
+# Social networks
+disqus:
+  shortname: mmares-cz
+facebook_username: Kvaternion
+github_username: TrinityCoder
+instagram_username: mmares_cz
+
 # Defaults
 defaults:
-  -
-    scope:
-      path: "assets/my-gpg-public-key.txt"
+  - scope:
+      path: "assets/my-gpg-public-key.gpg"
     values:
       sitemap: false
-  -
-    scope:
+  - scope:
       path: ""
       type: "posts"
     values:

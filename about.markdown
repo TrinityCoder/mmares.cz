@@ -6,7 +6,7 @@ permalink: /about-me/
 
 ## Welcome to my blog
 
-I am an IT worker / Senior Software Engineer from the [Czech Republic][1].
+I am an IT worker / Senior Software Engineer from the [Czech republic][1].
 I am largely interested in:
 
 * software development ([C99][2], [C++11][3] to [C++20][4], [Rust][5], [Java][6], Python[9] etc.),
@@ -16,6 +16,8 @@ I am largely interested in:
 * security (both network & sytem), hacking
 * DevSecOps (currently 50 % of my work)
 * embedded development.
+
+If you want to contact me privately, you can use [my GPG key][11].
 
 ### Contacts
 
@@ -32,3 +34,4 @@ I am largely interested in:
 [7]:  https://www.debian.org/
 [8]:  https://ubuntu.com/
 [10]: https://www.python.org/
+[11]: /assets/my-gpg-public-key.gpg
